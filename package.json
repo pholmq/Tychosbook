@@ -25,5 +25,8 @@
   "keywords": [],
   "devDependencies": {
     "pagefind": "^1.4.0"
+  },
+  "overrides": {
+    "zod": "4.3.6"
   }
 }
